@@ -50,4 +50,4 @@ def main():
     show_warning()
 
 if __name__ == "__main__":
-    main()0
+    main()
